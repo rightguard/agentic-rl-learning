@@ -1,0 +1,147 @@
+Terminal log: /mnt/e/agentic-rl/experiments/task1/output/logs/train_20261215-232833.log
+Loaded env keys from .env: SWANLAB_APIKEY (values redacted)
+SwanLab API key: loaded from env var SWANLAB_APIKEY (value redacted)
+Model path (relative): ../model -> /mnt/e/agentic-rl/model
+Dataset file (relative): ../datasets/gsm8k/train-00000-of-00001.parquet -> /mnt/e/agentic-rl/datasets/gsm8k/train-00000-of-00001.parquet
+Loading GSM8K train split...
+Loaded 7473 training examples
+Local model: /mnt/e/agentic-rl/model
+Run name: grpo-sync-model-gsm8k-importance-sampling-steps2
+Run output: /mnt/e/agentic-rl/experiments/task1/output/runs/grpo-sync-model-gsm8k-importance-sampling-steps2-20261215-232833
+SwanLab log dir: /mnt/e/agentic-rl/experiments/task1/output/swanlab
+CUDA device: NVIDIA GeForce RTX 3060 Laptop GPU
+GPU memory free/total: 5.00 / 6.00 GiB
+trainable params: 9,175,040 || all params: 605,224,960 || trainable%: 1.5160
+swanlab: Currently logged in as: 秋话 to https://api.swanlab.cn. Use `swanlab login --relogin` to force relogin
+swanlab: Tracking run with swanlab version 0.10.7
+swanlab: 💾 Run data saved at /mnt/e/agentic-rl/experiments/task1/output/swanlab/run-20261215_232849-eeoupk6q
+swanlab: 📁 View project at https://swanlab.cn/@1982508/agentic-rl-lab-task1-local
+swanlab: 🚀 View run grp...-model-gsm8k-importance-sampling-steps2 at https://swanlab.cn/@1982508/agentic-rl-lab-task1-local/runs/eeoupk6q
+GRPO training:   0%|          | 0/2 [00:00<?, ?step/s]
+Step 1 prompts:   0%|          | 0/2 [00:00<?, ?prompt/s][A
+
+rollouts:   0%|          | 0/8 [00:00<?, ?sample/s][A[A
+
+rollouts:  12%|#2        | 1/8 [00:08<00:56,  8.05s/sample][A[A
+
+rollouts:  25%|##5       | 2/8 [00:15<00:45,  7.63s/sample][A[A
+
+rollouts:  38%|###7      | 3/8 [00:22<00:37,  7.49s/sample][A[A
+
+rollouts:  50%|#####     | 4/8 [00:30<00:30,  7.54s/sample][A[A
+
+rollouts:  62%|######2   | 5/8 [00:39<00:24,  8.21s/sample][A[A
+
+rollouts:  75%|#######5  | 6/8 [00:46<00:15,  7.60s/sample][A[A
+
+rollouts:  88%|########7 | 7/8 [00:52<00:07,  7.14s/sample][A[A
+
+rollouts: 100%|##########| 8/8 [00:57<00:00,  6.61s/sample][A[A
+
+                                                           [A[A
+Step 1 prompts:  50%|#####     | 1/2 [00:57<00:57, 57.87s/prompt][A
+
+rollouts:   0%|          | 0/8 [00:00<?, ?sample/s][A[A
+
+rollouts:  12%|#2        | 1/8 [00:05<00:38,  5.46s/sample][A[A
+
+rollouts:  25%|##5       | 2/8 [00:14<00:44,  7.43s/sample][A[A
+
+rollouts:  38%|###7      | 3/8 [00:22<00:40,  8.01s/sample][A[A
+
+rollouts:  50%|#####     | 4/8 [00:29<00:29,  7.34s/sample][A[A
+
+rollouts:  62%|######2   | 5/8 [00:37<00:23,  7.82s/sample][A[A
+
+rollouts:  75%|#######5  | 6/8 [00:45<00:15,  7.82s/sample][A[A
+
+rollouts:  88%|########7 | 7/8 [00:52<00:07,  7.33s/sample][A[A
+
+rollouts: 100%|##########| 8/8 [01:01<00:00,  7.87s/sample][A[A
+
+                                                           [A[A
+Step 1 prompts: 100%|##########| 2/2 [01:58<00:00, 59.79s/prompt][A
+                                                                 [A
+Step 1 backward:   0%|          | 0/8 [00:00<?, ?completion/s][A
+Step 1 backward:  12%|#2        | 1/8 [00:00<00:03,  2.18completion/s][A
+Step 1 backward:  25%|##5       | 2/8 [00:00<00:02,  2.34completion/s][A
+Step 1 backward:  38%|###7      | 3/8 [00:01<00:02,  2.41completion/s][A
+Step 1 backward:  50%|#####     | 4/8 [00:01<00:01,  2.47completion/s][A
+Step 1 backward:  62%|######2   | 5/8 [00:02<00:01,  2.51completion/s][A
+Step 1 backward:  75%|#######5  | 6/8 [00:02<00:00,  2.37completion/s][A
+Step 1 backward:  88%|########7 | 7/8 [00:02<00:00,  2.37completion/s][A
+Step 1 backward: 100%|##########| 8/8 [00:03<00:00,  2.33completion/s][A
+                                                                      [AGRPO training:   0%|          | 0/2 [02:02<?, ?step/s, degenerate=50%, loss=-0.05553, reward=0.875]Step 01/2 | reward: 0.875 | degenerate: 50% | datums: 8 | train_tokens: 713 | avg_gen_len: 85.2 | loss_mean: -0.055528
+GRPO training:  50%|#####     | 1/2 [02:02<02:02, 122.69s/step, degenerate=50%, loss=-0.05553, reward=0.875]
+Step 2 prompts:   0%|          | 0/2 [00:00<?, ?prompt/s][A
+
+rollouts:   0%|          | 0/8 [00:00<?, ?sample/s][A[A
+
+rollouts:  12%|#2        | 1/8 [00:08<01:00,  8.63s/sample][A[A
+
+rollouts:  25%|##5       | 2/8 [00:19<01:01, 10.21s/sample][A[A
+
+rollouts:  38%|###7      | 3/8 [00:30<00:52, 10.54s/sample][A[A
+
+rollouts:  50%|#####     | 4/8 [00:44<00:46, 11.62s/sample][A[A
+
+rollouts:  62%|######2   | 5/8 [01:01<00:40, 13.57s/sample][A[A
+
+rollouts:  75%|#######5  | 6/8 [01:10<00:24, 12.05s/sample][A[A
+
+rollouts:  88%|########7 | 7/8 [01:28<00:13, 13.94s/sample][A[A
+
+rollouts: 100%|##########| 8/8 [01:40<00:00, 13.29s/sample][A[A
+
+                                                           [A[A
+Step 2 prompts:  50%|#####     | 1/2 [01:40<01:40, 100.01s/prompt][A
+
+rollouts:   0%|          | 0/8 [00:00<?, ?sample/s][A[A
+
+rollouts:  12%|#2        | 1/8 [00:15<01:48, 15.56s/sample][A[A
+
+rollouts:  25%|##5       | 2/8 [00:25<01:14, 12.47s/sample][A[A
+
+rollouts:  38%|###7      | 3/8 [00:36<00:57, 11.57s/sample][A[A
+
+rollouts:  50%|#####     | 4/8 [00:45<00:42, 10.72s/sample][A[A
+
+rollouts:  62%|######2   | 5/8 [00:56<00:31, 10.63s/sample][A[A
+
+rollouts:  75%|#######5  | 6/8 [01:09<00:23, 11.62s/sample][A[A
+
+rollouts:  88%|########7 | 7/8 [01:21<00:11, 11.67s/sample][A[A
+
+rollouts: 100%|##########| 8/8 [01:36<00:00, 12.71s/sample][A[A
+
+                                                           [A[A
+Step 2 prompts: 100%|##########| 2/2 [03:16<00:00, 97.96s/prompt] [A
+                                                                 [A
+Step 2 backward:   0%|          | 0/16 [00:00<?, ?completion/s][A
+Step 2 backward:   6%|6         | 1/16 [00:00<00:06,  2.34completion/s][A
+Step 2 backward:  12%|#2        | 2/16 [00:00<00:05,  2.59completion/s][A
+Step 2 backward:  19%|#8        | 3/16 [00:01<00:05,  2.32completion/s][A
+Step 2 backward:  25%|##5       | 4/16 [00:01<00:05,  2.28completion/s][A
+Step 2 backward:  31%|###1      | 5/16 [00:02<00:04,  2.21completion/s][A
+Step 2 backward:  38%|###7      | 6/16 [00:02<00:04,  2.30completion/s][A
+Step 2 backward:  44%|####3     | 7/16 [00:03<00:03,  2.27completion/s][A
+Step 2 backward:  50%|#####     | 8/16 [00:03<00:03,  2.29completion/s][A
+Step 2 backward:  56%|#####6    | 9/16 [00:03<00:02,  2.35completion/s][A
+Step 2 backward:  62%|######2   | 10/16 [00:04<00:02,  2.34completion/s][A
+Step 2 backward:  69%|######8   | 11/16 [00:04<00:02,  2.27completion/s][A
+Step 2 backward:  75%|#######5  | 12/16 [00:05<00:01,  2.37completion/s][A
+Step 2 backward:  81%|########1 | 13/16 [00:05<00:01,  2.47completion/s][A
+Step 2 backward:  88%|########7 | 14/16 [00:05<00:00,  2.47completion/s][A
+Step 2 backward:  94%|#########3| 15/16 [00:06<00:00,  2.56completion/s][A
+Step 2 backward: 100%|##########| 16/16 [00:06<00:00,  2.50completion/s][A
+                                                                        [AGRPO training:  50%|#####     | 1/2 [05:25<02:02, 122.69s/step, degenerate=0%, loss=0.00204, reward=0.688]  Step 02/2 | reward: 0.688 | degenerate: 0% | datums: 16 | train_tokens: 2189 | avg_gen_len: 136.8 | loss_mean: 0.002043
+GRPO training: 100%|##########| 2/2 [05:26<00:00, 170.21s/step, degenerate=0%, loss=0.00204, reward=0.688]GRPO training: 100%|##########| 2/2 [05:26<00:00, 163.08s/step, degenerate=0%, loss=0.00204, reward=0.688]
+Saving local LoRA adapter to: /mnt/e/agentic-rl/experiments/task1/output/runs/grpo-sync-model-gsm8k-importance-sampling-steps2-20261215-232833/final_adapter
+Training completed.
+Adapter: /mnt/e/agentic-rl/experiments/task1/output/runs/grpo-sync-model-gsm8k-importance-sampling-steps2-20261215-232833/final_adapter
+Metrics: /mnt/e/agentic-rl/experiments/task1/output/runs/grpo-sync-model-gsm8k-importance-sampling-steps2-20261215-232833/metrics.jsonl
+Rollouts: /mnt/e/agentic-rl/experiments/task1/output/runs/grpo-sync-model-gsm8k-importance-sampling-steps2-20261215-232833/rollouts.jsonl
+swanlab: 📁 View project at https://swanlab.cn/@1982508/agentic-rl-lab-task1-local
+swanlab: 🚀 View run grp...-model-gsm8k-importance-sampling-steps2 at https://swanlab.cn/@1982508/agentic-rl-lab-task1-local/runs/eeoupk6q
+swanlab: Upload complete: 436 records
+Total time: 327.9s

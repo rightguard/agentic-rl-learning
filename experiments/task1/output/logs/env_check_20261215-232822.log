@@ -1,0 +1,21 @@
+Terminal log: /mnt/e/agentic-rl/experiments/task1/output/logs/env_check_20261215-232822.log
+Loaded config: /mnt/e/agentic-rl/experiments/config.yaml
+Python: 3.10.20
+Loaded env keys from .env: SWANLAB_APIKEY (values redacted)
+[OK] torch: 2.10.0+cu128
+[OK] transformers: 4.57.6
+[OK] datasets: 4.4.1
+[OK] peft: 0.17.1
+[OK] swanlab: 0.10.7
+[OK] tqdm: 4.67.3
+PyTorch: 2.10.0+cu128
+CUDA available: True
+GPU: NVIDIA GeForce RTX 3060 Laptop GPU
+GPU memory: 5.00 GiB free / 6.00 GiB total
+Model path (relative): ../model -> /mnt/e/agentic-rl/model
+Model directory exists: True
+config.json exists: True
+Dataset file (relative): ../datasets/gsm8k/train-00000-of-00001.parquet -> /mnt/e/agentic-rl/datasets/gsm8k/train-00000-of-00001.parquet
+Dataset file exists: True
+SwanLab mode: online; API key env SWANLAB_APIKEY: set (redacted)
+Environment check passed.
