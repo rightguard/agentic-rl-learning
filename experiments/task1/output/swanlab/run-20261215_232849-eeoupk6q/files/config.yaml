@@ -1,0 +1,104 @@
+all_data:
+  desc: ''
+  sort: 5
+  value: false
+backend:
+  desc: ''
+  sort: 22
+  value: local-transformers-peft
+batch_size:
+  desc: ''
+  sort: 6
+  value: 2
+beta1:
+  desc: ''
+  sort: 13
+  value: 0.9
+beta2:
+  desc: ''
+  sort: 14
+  value: 0.95
+dataset:
+  desc: ''
+  sort: 18
+  value: openai/gsm8k
+dataset_file:
+  desc: ''
+  sort: 1
+  value: ../datasets/gsm8k/train-00000-of-00001.parquet
+dataset_size:
+  desc: ''
+  sort: 20
+  value: 7473
+dataset_split:
+  desc: ''
+  sort: 19
+  value: train
+effective_steps:
+  desc: ''
+  sort: 17
+  value: 2
+group_size:
+  desc: ''
+  sort: 7
+  value: 8
+learning_rate:
+  desc: ''
+  sort: 12
+  value: 4.0e-05
+lora_rank:
+  desc: ''
+  sort: 3
+  value: 32
+lora_target_modules:
+  desc: ''
+  sort: 24
+  value:
+  - q_proj
+  - k_proj
+  - v_proj
+  - o_proj
+loss_fn:
+  desc: ''
+  sort: 21
+  value: importance_sampling
+max_tokens:
+  desc: ''
+  sort: 8
+  value: 512
+model_path:
+  desc: ''
+  sort: 0
+  value: ../model
+output_root:
+  desc: ''
+  sort: 2
+  value: task1/output
+precision:
+  desc: ''
+  sort: 23
+  value: float16
+seed:
+  desc: ''
+  sort: 11
+  value: 42
+steps:
+  desc: ''
+  sort: 4
+  value: 2
+swanlab_mode:
+  desc: ''
+  sort: 15
+  value: online
+swanlab_project:
+  desc: ''
+  sort: 16
+  value: agentic-rl-lab-task1-local
+temperature:
+  desc: ''
+  sort: 9
+  value: 1.0
+top_p:
+  desc: ''
+  sort: 10
+  value: 1.0
