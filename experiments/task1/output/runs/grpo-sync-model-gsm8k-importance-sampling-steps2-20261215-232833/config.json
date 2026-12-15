@@ -1,0 +1,19 @@
+{
+  "model_path": "../model",
+  "dataset_file": "../datasets/gsm8k/train-00000-of-00001.parquet",
+  "output_root": "task1/output",
+  "lora_rank": 32,
+  "steps": 2,
+  "all_data": false,
+  "batch_size": 2,
+  "group_size": 8,
+  "max_tokens": 512,
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "seed": 42,
+  "learning_rate": 4e-05,
+  "beta1": 0.9,
+  "beta2": 0.95,
+  "swanlab_mode": "online",
+  "swanlab_project": "agentic-rl-lab-task1-local"
+}

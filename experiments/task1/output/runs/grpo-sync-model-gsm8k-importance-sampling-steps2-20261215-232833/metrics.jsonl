@@ -1,0 +1,2 @@
+{"step": 0, "reward": 0.875, "frac_degenerate": 0.5, "rollout/avg_gen_len": 85.25, "datums": 8, "train_tokens": 713, "loss": -0.0555275974567943, "loss_mean": -0.0555275974567943}
+{"step": 1, "reward": 0.6875, "frac_degenerate": 0.0, "rollout/avg_gen_len": 136.8125, "datums": 16, "train_tokens": 2189, "loss": 0.00204258958407873, "loss_mean": 0.00204258958407873}
